@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>সারা দেশ ব্যাপি মানোন্নয়ন পরীক্ষা – ৩রা অক্টোবর ২০২৫</title>
+  <meta name="description" content="সারা দেশ ব্যাপি মানোন্নয়ন পরীক্ষা (৩রা অক্টোবর ২০২৫) – প্রাথমিক সদস্য, কর্মী ও কেন্দ্রীয় কাউন্সিল সদস্যদের সিলেবাস, পিডিএফ লিংক, সময় ও প্রস্তুতি নির্দেশনা।" />
+  <style>
+    :root {
+      --primary: #1a365d;
+      --secondary: #2d3748;
+      --accent: #3182ce;
+      --accent-light: #4299e1;
+      --text: #2d3748;
+      --text-light: #718096;
+      --background: #f7fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --success: #38a169;
+      --warning: #d69e2e;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Roboto', 'Noto Sans Bengali', 'Kalpurush', Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--background);
+      background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+      background-size: cover;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 1rem;
+    }
+
+    .logo {
+      width: 70px;
+      height: 70px;
+      background-color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo-text {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .exam-info {
+      background-color: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 12px;
+      padding: 1rem;
+      margin: 1.5rem auto;
+      max-width: 600px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .exam-badge {
+      background-color: var(--accent);
+      color: white;
+      padding: 8px 16px;
+      border-radius: 50px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .exam-badge i {
+      font-size: 1.1rem;
+    }
+
+    .hero {
+      padding: 3rem 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      max-width: 800px;
+      margin: 0 auto 2rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .card-header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 1.5rem;
+      justify-content: center;
+    }
+
+    .tab {
+      padding: 12px 24px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      flex: 1;
+      text-align: center;
+      min-width: 120px;
+    }
+
+    .tab:hover {
+      background-color: #edf2f7;
+    }
+
+    .tab.active {
+      background-color: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .book-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .book-item {
+      display: flex;
+      align-items: flex-start;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .book-item:last-child {
+      border-bottom: none;
+    }
+
+    .book-number {
+      background-color: var(--accent);
+      color: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      flex-shrink: 0;
+      font-weight: bold;
+    }
+
+    .book-details {
+      flex: 1;
+    }
+
+    .book-title {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .book-description {
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 1.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background-color: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-light);
+      text-decoration: none;
+      color: white;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--accent);
+      color: white;
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .exam-tips {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 3rem 0;
+      box-shadow: var(--shadow);
+    }
+
+    .exam-tips h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .tip-card {
+      background-color: #f8fafc;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      border-left: 4px solid var(--accent);
+    }
+
+    .tip-card i {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .tip-card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 2rem 0;
+    }
+
+    .countdown-item {
+      background-color: var(--card-bg);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      min-width: 80px;
+      box-shadow: var(--shadow);
+    }
+
+    .countdown-value {
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .countdown-label {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-top: 5px;
+    }
+
+    /* Mobile-specific styles */
+    @media (max-width: 768px) {
+      .logo-container {
+        flex-direction: column;
+      }
+      
+      .logo-text {
+        font-size: 1.5rem;
+      }
+      
+      .hero h1 {
+        font-size: 2rem;
+      }
+      
+      .tabs {
+        flex-direction: row;
+      }
+      
+      .tab {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+        min-width: 100px;
+      }
+      
+      .actions {
+        flex-direction: column;
+      }
+      
+      .countdown {
+        flex-wrap: wrap;
+      }
+      
+      .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+      }
+      
+      .tip-card {
+        padding: 1rem;
+      }
+      
+      .tip-card h3 {
+        font-size: 1rem;
+      }
+      
+      .tip-card p {
+        font-size: 0.85rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 15px;
+      }
+      
+      .logo {
+        width: 60px;
+        height: 60px;
+      }
+      
+      .logo-text {
+        font-size: 1.3rem;
+      }
+      
+      .exam-badge {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+      }
+      
+      .hero {
+        padding: 2rem 0;
+      }
+      
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      
+      .hero p {
+        font-size: 1rem;
+      }
+      
+      .tab {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+        min-width: 90px;
+      }
+      
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo-container">
+        <div class="logo">
+          <img src="https://drive.google.com/thumbnail?id=1KMoPJ3i3kwjda3e2sHTSrDfPIypaaSIP&sz=w1200" alt="বাংলাদেশ আহলেহাদীছ যুবসংঘ লোগো">
+        </div>
+        <div class="logo-text">বাংলাদেশ আহলেহাদীছ যুবসংঘ</div>
+      </div>
+      
+      <div class="exam-info">
+        <div class="exam-badge">
+          <i>📚</i> সারা দেশ ব্যাপি মানোন্নয়ন পরীক্ষা
+        </div>
+        <div class="exam-badge">
+          <i>📅</i> ৩ অক্টোবর ২০২৫
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>মানোন্নয়ন পরীক্ষা ২০২৫</h1>
+      <p>প্রাথমিক সদস্য, কর্মী ও কেন্দ্রীয় কাউন্সিল সদস্যদের জন্য সিলেবাস, পাঠ্যবই এবং প্রস্তুতি নির্দেশিকা</p>
+      
+      <div class="countdown">
+        <div class="countdown-item">
+          <div class="countdown-value" id="days">00</div>
+          <div class="countdown-label">দিন</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value" id="hours">00</div>
+          <div class="countdown-label">ঘন্টা</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value" id="minutes">00</div>
+          <div class="countdown-label">মিনিট</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value" id="seconds">00</div>
+          <div class="countdown-label">সেকেন্ড</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="card">
+      <div class="card-header">
+        <h2>পরীক্ষার সিলেবাস ও পাঠ্যবই</h2>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <div class="tab active" data-target="primary">প্রাথমিক সদস্য</div>
+          <div class="tab" data-target="worker">কর্মী</div>
+          <div class="tab" data-target="council">কেন্দ্রীয় কাউন্সিল</div>
+        </div>
+
+        <div id="panel-primary" class="panel active">
+          <h3>প্রাথমিক সদস্যদের পাঠ্য বইসমূহ</h3>
+          <ul class="book-list">
+            <li class="book-item">
+              <div class="book-number">1</div>
+              <div class="book-details">
+                <div class="book-title">পরিচিতি</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">2</div>
+              <div class="book-details">
+                <div class="book-title">গঠনতন্ত্র</div>
+                <div class="book-description">(প্রথম থেকে পঞ্চম অধ্যায় পর্যন্ত)</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">3</div>
+              <div class="book-details">
+                <div class="book-title">ফিরক্বা নাজিয়াহ</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">4</div>
+              <div class="book-details">
+                <div class="book-title">উদাত্ত আহ্বান</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">5</div>
+              <div class="book-details">
+                <div class="book-title">আক্বীদা ইসলামিয়া</div>
+              </div>
+            </li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/10GU7d62H6yyHqk9iPjz_eh6Nat4jBbF9/view?usp=drivesdk" target="_blank" rel="noopener">
+              <i>📚</i> প্রাথমিক – সব পিডিএফ ডাউনলোড
+            </a>
+          </div>
+        </div>
+
+        <div id="panel-worker" class="panel">
+          <h3>কর্মীদের পাঠ্য বইসমূহ</h3>
+          <ul class="book-list">
+            <li class="book-item">
+              <div class="book-number">1</div>
+              <div class="book-details">
+                <div class="book-title">গঠনতন্ত্র</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">2</div>
+              <div class="book-details">
+                <div class="book-title">কর্মপদ্ধতি</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">3</div>
+              <div class="book-details">
+                <div class="book-title">সমাজ বিপ্লবের ধারা</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">4</div>
+              <div class="book-details">
+                <div class="book-title">আহলেহাদীছ আন্দোলন বাংলাদেশ কি চায়, কেন চায়, কিভাবে চায়?</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">5</div>
+              <div class="book-details">
+                <div class="book-title">আহলেহাদীছ আন্দোলন কি ও কেন?</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">6</div>
+              <div class="book-details">
+                <div class="book-title">ইক্বামতে দ্বীন: পথ ও পদ্ধতি</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">7</div>
+              <div class="book-details">
+                <div class="book-title">শারঈ ইমারত</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">8</div>
+              <div class="book-details">
+                <div class="book-title">জিহাদ ও ক্বিতাল</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">9</div>
+              <div class="book-details">
+                <div class="book-title">নবীদের কাহিনী</div>
+                <div class="book-description">(১ম ও ২য় খণ্ড)</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">10</div>
+              <div class="book-details">
+                <div class="book-title">আত-তাহরীক ও তাওহীদের ডাক পত্রিকার পূর্ববর্তী এক বছরের সম্পাদকীয়</div>
+              </div>
+            </li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/10Gq16JdV3dbwy-Gkfc7wa2lEnnkCNkJD/view?usp=drivesdk" target="_blank" rel="noopener">
+              <i>📚</i> কর্মী – সব পিডিএফ ডাউনলোড
+            </a>
+          </div>
+        </div>
+
+        <div id="panel-council" class="panel">
+          <h3>কেন্দ্রীয় কাউন্সিল সদস্যদের পাঠ্য বইসমূহ</h3>
+          <ul class="book-list">
+            <li class="book-item">
+              <div class="book-number">1</div>
+              <div class="book-details">
+                <div class="book-title">তাফসীরুল কুরআন</div>
+                <div class="book-description">(২৯ ও ৩০তম পারা)</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">2</div>
+              <div class="book-details">
+                <div class="book-title">তিনটি মতবাদ</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">3</div>
+              <div class="book-details">
+                <div class="book-title">সীরাতুর রাসূল (ছাঃ)</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">4</div>
+              <div class="book-details">
+                <div class="book-title">থিসিস: আহলেহাদীছ আন্দোলন: উৎপত্তি ও ক্রমবিকাশ</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">5</div>
+              <div class="book-details">
+                <div class="book-title">ধর্মনিরপেক্ষতাবাদ</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">6</div>
+              <div class="book-details">
+                <div class="book-title">হাদীছের প্রমাণিকতা</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">7</div>
+              <div class="book-details">
+                <div class="book-title">সমাজ পরিবর্তনের স্থায়ী কর্মসূচী</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">8</div>
+              <div class="book-details">
+                <div class="book-title">সালাফী দাওয়াতের মূলনীতি</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">9</div>
+              <div class="book-details">
+                <div class="book-title">ইসলামী খেলাফত ও নেতৃত্ব নির্বাচন</div>
+                <div class="book-description">(সর্বশেষ সংস্করণ)</div>
+              </div>
+            </li>
+            <li class="book-item">
+              <div class="book-number">10</div>
+              <div class="book-details">
+                <div class="book-title">আত-তাহরীক ও তাওহীদের ডাক পত্রিকার পূর্ববর্তী এক বছরের সম্পাদকীয়</div>
+              </div>
+            </li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/10ay1WeCXNHisLaFbHqVb5QGvMnc2RMRk/view?usp=drivesdk" target="_blank" rel="noopener">
+              <i>📚</i> কেন্দ্রীয় কাউন্সিল – সব পিডিএফ ডাউনলোড
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="exam-tips">
+      <h2>পরীক্ষার প্রস্তুতি টিপস</h2>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <i>📖</i>
+          <h3>নিয়মিত পড়াশোনা</h3>
+          <p>প্রতিদিন নির্দিষ্ট সময় পড়াশোনা করুন এবং রিভিশন দিন</p>
+        </div>
+        <div class="tip-card">
+          <i>📝</i>
+          <h3>নোট তৈরি করুন</h3>
+          <p>গুরুত্বপূর্ণ বিষয়গুলো নোট করে রাখুন দ্রুত রিভিশনের জন্য</p>
+        </div>
+        <div class="tip-card">
+          <i>⏱️</i>
+          <h3>সময় ব্যবস্থাপনা</h3>
+          <p>প্রতিটি বিষয়ের জন্য আলাদা আলাদা সময় বরাদ্দ রাখুন</p>
+        </div>
+        <div class="tip-card">
+          <i>🧠</i>
+          <h3>বুঝে পড়ুন</h3>
+          <p>শুধু মুখস্থ না করে বিষয়গুলো বুঝে পড়ার চেষ্টা করুন</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Tab functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const tabs = document.querySelectorAll('.tab');
+      const panels = document.querySelectorAll('.panel');
+      
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          // Remove active class from all tabs and panels
+          tabs.forEach(t => t.classList.remove('active'));
+          panels.forEach(p => p.classList.remove('active'));
+          
+          // Add active class to clicked tab
+          tab.classList.add('active');
+          
+          // Show corresponding panel
+          const targetId = tab.getAttribute('data-target');
+          document.getElementById(`panel-${targetId}`).classList.add('active');
+        });
+      });
+      
+      // Countdown timer
+      const examDate = new Date('October 3, 2025 00:00:00').getTime();
+      
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const timeLeft = examDate - now;
+        
+        const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+        
+        document.getElementById('days').textContent = days < 10 ? '0' + days : days;
+        document.getElementById('hours').textContent = hours < 10 ? '0' + hours : hours;
+        document.getElementById('minutes').textContent = minutes < 10 ? '0' + minutes : minutes;
+        document.getElementById('seconds').textContent = seconds < 10 ? '0' + seconds : seconds;
+        
+        if (timeLeft < 0) {
+          clearInterval(countdownInterval);
+          document.querySelector('.countdown').innerHTML = '<div class="exam-badge">পরীক্ষা সম্পন্ন হয়েছে</div>';
+        }
+      }
+      
+      // Update countdown every second
+      const countdownInterval = setInterval(updateCountdown, 1000);
+      updateCountdown(); // Initial call
+    });
+  </script>
+</body>
+</html>
